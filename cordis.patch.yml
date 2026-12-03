@@ -1,0 +1,6 @@
+- insert:
+    - id: prompt-inject-editor
+      name: dsh-prompt-inject-editor
+      config:
+        enabled: true
+        rules: {}

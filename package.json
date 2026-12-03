@@ -1,0 +1,49 @@
+{
+  "name": "dsh-prompt-inject-editor",
+  "version": "0.1.0",
+  "description": "系统提示词注入编辑器：在侧边栏查看、编辑、禁用任意插件（含 DSH 核心）注入 system-prompt 的 section 与 context。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/outmanamme/dsh-prompt-inject-editor.git"
+  },
+  "homepage": "https://github.com/outmanamme/dsh-prompt-inject-editor#readme",
+  "bugs": {
+    "url": "https://github.com/outmanamme/dsh-prompt-inject-editor/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "system-prompt",
+    "prompt-injection"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
